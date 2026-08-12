@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="c3eca9b2-1c83-4ef9-a918-08730fcf1d6f" name="Changes" comment="+ 8.5-alpine-apache2" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="userSettingsFile" value="$PROJECT_DIR$/../../../../工作/支持工具/settings-ke.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3HJpEUlsPhaTKElfxciSVnnJOTi" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SONARLINT_PRECOMMIT_ANALYSIS": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/weihong/个人空间/个人/项目代码/github/fast-php-env"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.32098.37" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c3eca9b2-1c83-4ef9-a918-08730fcf1d6f" name="Changes" comment="" />
+      <created>1785595915219</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1785595915219</updated>
+    </task>
+    <task id="LOCAL-00001" summary="+ 8.5-alpine-apache2">
+      <option name="closed" value="true" />
+      <created>1785603069082</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1785603069082</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="+ 8.5-alpine-apache2" />
+    <option name="LAST_COMMIT_MESSAGE" value="+ 8.5-alpine-apache2" />
+  </component>
+  <component name="com.ke.global.state.CodeLink_Configuration">
+    <option name="webViewProjectConfig">
+      <WebViewProjectConfig>
+        <option name="claudeCodeIDEInfo">
+          <ClaudeCodeIDEInfo>
+            <option name="addedDir">
+              <list />
+            </option>
+            <option name="modelName" value="claude-3.5-sonnet" />
+          </ClaudeCodeIDEInfo>
+        </option>
+        <option name="gitInfo">
+          <list />
+        </option>
+        <option name="isMavenProject" value="false" />
+        <option name="jdkVersion" value="21" />
+        <option name="sideCarIDEInfo">
+          <SideCarIDEInfo>
+            <option name="allFiles">
+              <set>
+                <option value="$PROJECT_DIR$/README.md" />
+              </set>
+            </option>
+            <option name="autoRun" value="false" />
+            <option name="editorUrl" value="http://127.0.0.1:41100/" />
+            <option name="openFiles">
+              <set>
+                <option value="$PROJECT_DIR$/README.md" />
+              </set>
+            </option>
+            <option name="projectId" value="1dffb55b" />
+            <option name="rootDirectory" value="$PROJECT_DIR$" />
+            <option name="shell" value="/bin/bash" />
+            <option name="sideCarPort" value="42424" />
+            <option name="socketPort" value="41100" />
+            <option name="todoWriteAsLoading" value="true" />
+          </SideCarIDEInfo>
+        </option>
+        <option name="workspaceFileType" value="Dockerfile" />
+      </WebViewProjectConfig>
+    </option>
+  </component>
+</project>
