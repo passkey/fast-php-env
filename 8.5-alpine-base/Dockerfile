@@ -11,7 +11,7 @@
 #                docker exec -it tbase /bin/sh
 # ------------------------------------------------------------------------------------
 
-FROM alpine:3.24
+FROM alpine:3.25
 LABEL maintainer="gengwh <8505569@qq.com>" version="1.0"
 
 ##
